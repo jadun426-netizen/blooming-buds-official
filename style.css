@@ -212,3 +212,9 @@ button, input, select, textarea { font: inherit; }
 .bouquet-cover img{width:100%;height:100%;object-fit:contain;display:block}
 @media(max-width:700px){.bouquet-cover{height:250px}}
 @media(max-width:420px){.bouquet-cover{height:220px}}
+
+
+/* Visible featured images on both main bouquet service cards */
+.additional-service-card .bouquet-card-image{display:block;width:100%;height:280px;margin:18px 0 4px;object-fit:contain;object-position:center;background:var(--ivory);border:1px solid rgba(53,75,53,.12)}
+@media(max-width:700px){.additional-service-card .bouquet-card-image{height:250px}}
+@media(max-width:420px){.additional-service-card .bouquet-card-image{height:220px}}
