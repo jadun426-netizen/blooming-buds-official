@@ -62,3 +62,22 @@ if (contactForm) {
     window.open(whatsappURL, "_blank", "noopener,noreferrer");
   });
 }
+
+
+// ---------- OPEN THE SELECTED BOUQUET GALLERY ----------
+document.querySelectorAll(".bouquet-gallery-toggle").forEach((button) => {
+  button.addEventListener("click", () => {
+    const galleryId = button.getAttribute("aria-controls");
+    const gallery = document.getElementById(galleryId);
+    if (!gallery) return;
+
+    const willOpen = gallery.hidden;
+    gallery.hidden = !willOpen;
+    button.setAttribute("aria-expanded", String(willOpen));
+    button.textContent = willOpen
+      ? "Hide Photos"
+      : (galleryId === "handBouquetGallery"
+          ? "View Hand Bouquet Photos"
+          : "View Basket Floral Bouquet Photos");
+  });
+});
