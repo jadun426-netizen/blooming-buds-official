@@ -194,3 +194,14 @@ button, input, select, textarea { font: inherit; }
 @media(max-width:900px){.additional-service-images img{height:220px}}
 @media(max-width:700px){.additional-services-grid{grid-template-columns:1fr;gap:18px}.additional-service-card{padding:18px}.additional-service-images{gap:10px}.additional-service-images img{height:220px}}
 @media(max-width:420px){.additional-service-images img{height:180px}}
+
+
+/* Click-to-open bouquet galleries */
+.bouquet-gallery-toggle{display:inline-flex;align-items:center;justify-content:center;margin-top:18px;padding:11px 17px;border:1px solid var(--green);background:var(--green);color:var(--white);font:600 13px var(--sans);cursor:pointer;transition:background .25s ease}
+.bouquet-gallery-toggle:hover{background:var(--burgundy);border-color:var(--burgundy)}
+.additional-service-images[hidden]{display:none}
+.additional-service-images:not([hidden]){display:grid}
+.additional-service-images .bouquet-photo-link{min-width:0}
+.additional-service-images img{height:250px;object-fit:contain}
+@media(max-width:700px){.additional-service-images img{height:220px}}
+@media(max-width:420px){.additional-service-images img{height:180px}}
