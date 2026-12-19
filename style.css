@@ -218,3 +218,52 @@ button, input, select, textarea { font: inherit; }
 .additional-service-card .bouquet-card-image{display:block;width:100%;height:280px;margin:18px 0 4px;object-fit:contain;object-position:center;background:var(--ivory);border:1px solid rgba(53,75,53,.12)}
 @media(max-width:700px){.additional-service-card .bouquet-card-image{height:250px}}
 @media(max-width:420px){.additional-service-card .bouquet-card-image{height:220px}}
+
+
+/* Bouquet card covers: fill the full card width with a clean crop */
+.additional-service-card .bouquet-card-image{
+  display:block;
+  width:100%;
+  height:340px;
+  margin:18px 0 4px;
+  object-fit:cover;
+  object-position:center;
+  background:var(--ivory);
+}
+@media(max-width:700px){.additional-service-card .bouquet-card-image{height:300px}}
+@media(max-width:420px){.additional-service-card .bouquet-card-image{height:260px}}
+
+/* In-page image viewer with a visible close/back control */
+.image-lightbox{
+  position:fixed;
+  inset:0;
+  z-index:3000;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:55px 24px 24px;
+  background:rgba(15,20,16,.94);
+}
+.image-lightbox.is-open{display:flex}
+.image-lightbox img{
+  width:auto;
+  max-width:min(92vw,1200px);
+  max-height:85vh;
+  height:auto;
+  object-fit:contain;
+}
+.lightbox-close{
+  position:absolute;
+  top:16px;
+  right:24px;
+  width:48px;
+  height:48px;
+  border:1px solid rgba(255,255,255,.65);
+  border-radius:50%;
+  color:#fff;
+  background:rgba(0,0,0,.35);
+  font-size:34px;
+  line-height:1;
+  cursor:pointer;
+}
+.lightbox-close:hover{background:var(--burgundy)}
