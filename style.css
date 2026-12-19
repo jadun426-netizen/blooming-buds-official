@@ -205,3 +205,10 @@ button, input, select, textarea { font: inherit; }
 .additional-service-images img{height:250px;object-fit:contain}
 @media(max-width:700px){.additional-service-images img{height:220px}}
 @media(max-width:420px){.additional-service-images img{height:180px}}
+
+
+/* Featured cover photo on each bouquet service card */
+.bouquet-cover{width:100%;height:270px;margin:18px 0 4px;overflow:hidden;background:var(--ivory);border:1px solid rgba(53,75,53,.10)}
+.bouquet-cover img{width:100%;height:100%;object-fit:contain;display:block}
+@media(max-width:700px){.bouquet-cover{height:250px}}
+@media(max-width:420px){.bouquet-cover{height:220px}}
