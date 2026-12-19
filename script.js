@@ -81,3 +81,41 @@ document.querySelectorAll(".bouquet-gallery-toggle").forEach((button) => {
           : "View Basket Floral Bouquet Photos");
   });
 });
+
+
+// ---------- BOUQUET PHOTO VIEWER (CLOSE WITH X OR ESCAPE) ----------
+const imageLightbox = document.getElementById("imageLightbox");
+const lightboxImage = document.getElementById("lightboxImage");
+const lightboxClose = document.getElementById("lightboxClose");
+
+function closeBouquetViewer() {
+  if (!imageLightbox) return;
+  imageLightbox.classList.remove("is-open");
+  imageLightbox.setAttribute("aria-hidden", "true");
+  lightboxImage.removeAttribute("src");
+  document.body.style.overflow = "";
+}
+
+document.querySelectorAll(".additional-service-images .bouquet-photo-link").forEach((photoLink) => {
+  photoLink.addEventListener("click", (event) => {
+    event.preventDefault();
+    const photo = photoLink.querySelector("img");
+    if (!photo || !imageLightbox || !lightboxImage) return;
+    lightboxImage.src = photoLink.href;
+    lightboxImage.alt = photo.alt || "Bouquet photo";
+    imageLightbox.classList.add("is-open");
+    imageLightbox.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+    lightboxClose.focus();
+  });
+});
+
+if (lightboxClose) lightboxClose.addEventListener("click", closeBouquetViewer);
+if (imageLightbox) {
+  imageLightbox.addEventListener("click", (event) => {
+    if (event.target === imageLightbox) closeBouquetViewer();
+  });
+}
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") closeBouquetViewer();
+});
