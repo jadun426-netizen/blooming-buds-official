@@ -267,3 +267,26 @@ button, input, select, textarea { font: inherit; }
   cursor:pointer;
 }
 .lightbox-close:hover{background:var(--burgundy)}
+
+
+/* Premium wide service-card photography */
+.additional-service-card .bouquet-card-image{
+  width:100%;
+  max-width:none;
+  height:360px;
+  display:block;
+  margin:22px 0 8px;
+  object-fit:cover;
+  object-position:center;
+  border:0;
+  background:#f4eee7;
+}
+@media(max-width:900px){
+  .additional-service-card .bouquet-card-image{height:320px}
+}
+@media(max-width:700px){
+  .additional-service-card .bouquet-card-image{height:300px}
+}
+@media(max-width:420px){
+  .additional-service-card .bouquet-card-image{height:250px}
+}
