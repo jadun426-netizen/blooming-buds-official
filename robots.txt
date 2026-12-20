@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jadun426-netizen.github.io/blooming-buds-official/sitemap.xml
