@@ -318,3 +318,15 @@ button, input, select, textarea { font: inherit; }
 @media(max-width:420px){
   .additional-service-images img{height:260px}
 }
+
+
+/* FAQ section added for customer clarity and answer-engine discovery */
+.faq{background:var(--cream)}
+.faq-list{max-width:900px;margin:0 auto;display:grid;gap:14px}
+.faq-item{background:var(--white);border:1px solid rgba(53,75,53,.12);padding:20px 24px}
+.faq-item summary{cursor:pointer;color:var(--green);font-family:var(--serif);font-size:19px;font-weight:600;list-style:none;position:relative;padding-right:30px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";position:absolute;right:0;top:0;color:var(--burgundy);font-family:var(--sans);font-size:24px}
+.faq-item[open] summary::after{content:"−"}
+.faq-item p{color:var(--muted);margin-top:12px;max-width:760px}
+@media(max-width:600px){.faq-item{padding:17px}.faq-item summary{font-size:17px}}
