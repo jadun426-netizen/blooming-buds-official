@@ -353,3 +353,6 @@ button, input, select, textarea { font: inherit; }
 .review-source{display:block;color:var(--burgundy);font-size:10px;font-weight:700;letter-spacing:1.1px;margin-bottom:17px}
 .review-card p{font-family:var(--serif);font-size:18px;line-height:1.65;color:var(--green)}
 @media(max-width:700px){.reviews-grid{grid-template-columns:1fr;gap:14px}.review-card{min-height:0;padding:23px 20px}}
+
+.google-reviews-link{display:inline-block;color:var(--burgundy);font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.google-reviews-link:hover{color:var(--green)}
