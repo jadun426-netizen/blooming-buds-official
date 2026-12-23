@@ -330,3 +330,13 @@ button, input, select, textarea { font: inherit; }
 .faq-item[open] summary::after{content:"−"}
 .faq-item p{color:var(--muted);margin-top:12px;max-width:760px}
 @media(max-width:600px){.faq-item{padding:17px}.faq-item summary{font-size:17px}}
+
+
+/* Simple WhatsApp ordering steps */
+.order-steps{background:#f0e8df}
+.order-steps-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.order-step{background:var(--white);padding:28px 24px;border:1px solid rgba(53,75,53,.10)}
+.order-step>span{display:inline-block;color:var(--burgundy);font-size:13px;font-weight:700;letter-spacing:1px;margin-bottom:15px}
+.order-step h3{font-family:var(--serif);font-size:22px;color:var(--green);margin-bottom:9px}
+.order-step p{font-size:14px;color:var(--muted)}
+@media(max-width:700px){.order-steps-grid{grid-template-columns:1fr;gap:14px}.order-step{padding:23px 20px}}
